@@ -19,3 +19,8 @@ type Battery struct {
 	Temp       float32 `json:"temp"`
 	SlotNumber int     `json:"slotNumber"`
 }
+
+type Notification struct {
+	Title string `json:"title"`
+	Body  string `json:"body"`
+}

@@ -6,11 +6,13 @@ import (
 )
 
 var (
-	SocketIO          *socketio.Io
-	StationController controller.StationController
+	SocketIO               *socketio.Io
+	StationController      controller.StationController
+	NotificationController controller.NotificationController
 )
 
 func InitContainer() {
 	SocketIO = socketio.New()
 	StationController = controller.NewStationController(SocketIO)
+	NotificationController = controller.NewNotificationController(SocketIO)
 }
